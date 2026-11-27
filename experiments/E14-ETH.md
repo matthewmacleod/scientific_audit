@@ -277,4 +277,8 @@ So I’d summarize E14 as:
 - Not a mismatch like E12, because OpenAI’s weaker formal theorem still suffices for the central scientific conclusion.
 
 
+Anthropic formal-math source revision:
+16a5ce41304fcdaea4e0be7c132e1c361dc26da5
+(cloned 2026-11-02; E14 bridge built against this checkout)
+
 
