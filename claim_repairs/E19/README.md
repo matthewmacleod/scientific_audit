@@ -19,7 +19,8 @@ The selected target does not assert the corresponding subcritical or equality no
 
 > For the symmetric three-state broadcast process, reconstruction occurs above the Kesten–Stigum threshold on regular \(b\)-ary trees and observed Poisson trees.
 
-This preserves the scope actually certified by the selected comparator while removing the unsupported exact-threshold, four-state, and stochastic-block-model extensions.
+
+This preserves the scope actually certified by the selected comparator while excluding the exact-threshold, four-state, and stochastic-block-model claims that are not supplied by this selected target.
 
 ## Certified relation
 

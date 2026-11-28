@@ -23,6 +23,8 @@ It does not establish a linear \(O(n)\) upper bound.
 
 This preserves the quantitative content actually supplied by the comparator while removing the unsupported strengthening from \(O(n\log n)\) to \(O(n)\).
 
+The stronger \(\Theta(n)\) claim may be supported by the later result family; this repair states only that it is not supplied by the selected \(k=3\) comparator audited here.
+
 ## Certified relation
 
 `E18_ClaimRepair.lean` defines the repaired claim using the same lower- and upper-bound structure supplied by the pinned comparator and proves it from `variance_main` specialized to \(k=3\).

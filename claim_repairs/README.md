@@ -23,3 +23,17 @@ Depending on the experiment, the certified relation may be:
 
 The purpose is not to force every audit into equivalence. It is to verify the
 specific semantic relationship asserted by the proposed repair.
+
+Inventory:
+```text
+E5   quantifier/uniformity repair
+E8   property-strength / provenance repair
+E9   asymptotic-domain repair
+E11  constructive-content boundary
+E12  representation-strength repair
+E14  common-consequence cross-formalization repair
+E15  provenance repair
+E16  implementation-derived consequence repair
+E18  quantitative-rate repair
+E19  directional/scope repair
+```
