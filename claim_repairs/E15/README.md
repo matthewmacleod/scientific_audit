@@ -66,6 +66,7 @@ independently re-prove the underlying CH-obstruction result.
 
 From `openai-math/lean`:
 
+```
     ROOT="$(pwd)"
     BASE_LEAN_PATH="$(lake env printenv LEAN_PATH)"
 
@@ -76,3 +77,4 @@ From `openai-math/lean`:
     lake env env \
       LEAN_PATH="$ROOT/audit_vendor:$BASE_LEAN_PATH" \
       lean "$ROOT/../../claim_repairs/E15/E15_ClaimRepair.lean"
+```
