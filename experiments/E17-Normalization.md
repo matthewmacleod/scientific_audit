@@ -9,6 +9,7 @@
 - [OpenAI Comparator: `TypeSystemNormalization.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/TypeSystemNormalization.lean)
 - [OpenAI Comparator configuration: `TypeSystemNormalization.json`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/TypeSystemNormalization.json)
 - [OpenAI implementation: `OAI/Computability/TypeSystem/Normalization.lean`](https://github.com/openai/math/blob/main/lean/OAI/Computability/TypeSystem/Normalization.lean)
+- [PLS Lab notes](https://www.pls-lab.org/normalization)
 
 ## Background
 

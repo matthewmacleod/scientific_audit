@@ -9,6 +9,7 @@
 - [OpenAI Comparator: `PiExponent.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/PiExponent.lean)
 - [OpenAI Lean implementation: `PiExponent/Main.lean`](https://github.com/openai/math/blob/main/lean/OAI/NumberTheory/PiExponent/Main.lean)
 - [OpenAI paper: The irrationality exponent of pi is 2](https://github.com/openai/math/tree/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026)
+- [Wikipedia Irrationality measure](https://en.wikipedia.org/wiki/Irrationality_measure)
 
 ## Background
 

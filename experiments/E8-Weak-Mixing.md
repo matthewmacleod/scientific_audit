@@ -10,7 +10,7 @@
 - [OpenAI triangle-billiards Lean development](https://github.com/openai/math/tree/main/lean/OAI/Dynamics/TriangleBilliards)
 
 - [Wikipedia Mixing](https://en.wikipedia.org/wiki/Mixing_(mathematics)
-
+- [Wikipedia Triangular billards](https://en.wikipedia.org/wiki/Triangular_billiards)
 
 ## Background
 
@@ -29,7 +29,7 @@ Compare the claim that the billiard flow is weakly mixing with the weaker proper
 Schematically,
 
 $$
-\operatorname{WeakMixing}(T)\Longrightarrow\operatorname{Ergodic}(T),
+\mathrm{WeakMixing}(T)\Longrightarrow\mathrm{Ergodic}(T),
 $$
 
 while ergodicity alone does not imply weak mixing in general.

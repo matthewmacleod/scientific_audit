@@ -12,6 +12,7 @@
 - [arXiv review](https://arxiv.org/abs/1010.3050)
 - [Wikipedia Chemical reaction network theory](https://en.wikipedia.org/wiki/Chemical_reaction_network_theory)
 - [A blog on reaction network theory](https://johncarlosbaez.wordpress.com/2011/11/12/network-theory-part-17/)
+- [Slides from William G. Lowrie](https://cbe.osu.edu/chemical-reaction-network-theory)
 
 ### Background
 

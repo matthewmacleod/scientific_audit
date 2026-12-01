@@ -15,6 +15,7 @@ variance result it actually targets.
 - [OpenAI Comparator: `SATVariance.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SATVariance.lean)
 - [OpenAI Comparator configuration: `SATVariance.json`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SATVariance.json)
 - [OpenAI implementation: `OAI/Probability/SATVariance/Main.lean`](https://github.com/openai/math/blob/main/lean/OAI/Probability/SATVariance/Main.lean)
+- [Wolfram MathWorld](https://mathworld.wolfram.com/Randomk-SAT.html)
 
 ## Background
 

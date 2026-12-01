@@ -123,23 +123,23 @@ The Borsuk obstruction should be invariant because an isometry preserves distanc
 There are really three invariances nested here:
 
 $$
-\operatorname{compact}(S)
+\mathrm{compact}(S)
 \iff
-\operatorname{compact}(eS),
+\mathrm{compact}(eS),
 $$
 
 $$
-\operatorname{diam}(S)
+\mathrm{diam}(S)
 =
-\operatorname{diam}(eS),
+\mathrm{diam}(eS),
 $$
 
 and most interestingly,
 
 $$
-\operatorname{HasTenSmallCover}(S,r)
+\mathrm{HasTenSmallCover}(S,r)
 \iff
-\operatorname{HasTenSmallCover}(eS,r).
+\mathrm{HasTenSmallCover}(eS,r).
 $$
 
 The last one follows because if
@@ -157,9 +157,9 @@ $$
 and
 
 $$
-\operatorname{diam}(e(C_i))
+\mathrm{diam}(e(C_i))
 =
-\operatorname{diam}(C_i).
+\mathrm{diam}(C_i).
 $$
 
 Conversely, because transport is an isometric equivalence, use transport.symm to pull the cover back. Mathlib directly supplies preservation of diameter under an IsometryEquiv. Lean Community
@@ -194,9 +194,9 @@ E6-B is now formally closed:
 
 $$
 \boxed{
-\operatorname{BorsukObstruction}(S,r)
+\mathrm{BorsukObstruction}(S,r)
 \iff
-\operatorname{BorsukObstruction}(e[S],r)
+\mathrm{BorsukObstruction}(e[S],r)
 }
 $$
 
@@ -228,7 +228,7 @@ clean.
 We have formally established:
 
 $$
-\dim_{\mathbb R}\{A\in\mathbb R^{4\times4}:A^T=A,\ \operatorname{tr}A=0\}=9,
+\dim_{\mathbb R}\{A\in\mathbb R^{4\times4}:A^T=A,\ \mathrm{tr}A=0\}=9,
 $$
 
 and, more strongly, constructed an actual linear isometry
@@ -270,7 +270,7 @@ So E6 currently looks like:
 E6-C3 is the last representation step: prove that OpenAI’s actual affine set
 
 $$
-\{A:A^T=A,\ \operatorname{tr}A=1\}
+\{A:A^T=A,\ \mathrm{tr}A=1\}
 $$
 
 is an isometric translate of this trace-zero direction space. Then we compose that translation with traceZeroToR9, and Borsuk’s matrix representation is genuinely an isometric copy of $(\mathbb R^9)$.

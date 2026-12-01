@@ -7,6 +7,8 @@
 - [OpenAI formalization scope: exactly three mutually unbiased bases in dimension six](https://github.com/openai/math/blob/main/lean/docs/266.md)
 - [OpenAI Comparator: `MUBSix.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/MUBSix.lean)
 - [OpenAI paper: The maximum number of mutually unbiased bases in dimension six](https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026)
+- [Wikipedia](https://en.wikipedia.org/wiki/Mutually_unbiased_bases)
+
 
 ## Experiment
 

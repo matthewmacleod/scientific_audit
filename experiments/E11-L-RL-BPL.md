@@ -7,6 +7,7 @@
 - [OpenAI formalization scope: exact derandomization of logarithmic space](https://github.com/openai/math/blob/main/lean/docs/103.md)
 - [OpenAI Comparator: `LogspaceEquality.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/LogspaceEquality.lean)
 - [OpenAI paper: Exact derandomization of logarithmic space](https://github.com/openai/math/tree/main/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026)
+- [Wikipedia RL complexity](https://en.wikipedia.org/wiki/RL_%28complexity%29)
 
 ## Background
 

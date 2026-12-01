@@ -19,6 +19,7 @@ this as the negation of uniform success on every input.
 - `ComparatorChallenges/RegularParity.json`
 - `OAI/InformationTheory/QuantumCircuit/Parity.lean`
 - `OAI/InformationTheory/QuantumCircuit/Main.lean`
+- [Open Quantum Problems](https://openquantumproblems.com/p/A20)
 
 ## Background
 

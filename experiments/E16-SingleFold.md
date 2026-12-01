@@ -9,6 +9,8 @@
 - [OpenAI Comparator: `SingleFold.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SingleFold.lean)
 - [OpenAI Comparator configuration: `SingleFold.json`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SingleFold.json)
 - [OpenAI implementation: `OAI/NumberTheory/SingleFold/Main.lean`](https://github.com/openai/math/blob/main/lean/OAI/NumberTheory/SingleFold/Main.lean)
+- [Wikipedia Hilbert's tenth problem](https://en.wikipedia.org/wiki/Hilbert%27s_tenth_problem)
+
 
 ## Background
 
@@ -354,7 +356,7 @@ $$
 for every input \(a\), and kernel-checked:
 
 $$
-\operatorname{Halting}(a)
+\mathrm{Halting}(a)
 \iff
 \exists w,\ Q_a(w)=0,
 $$
@@ -422,9 +424,9 @@ integer constants while leaving the witness variables free.
 We independently proved:
 
 $$
-\operatorname{eval}(\operatorname{specialize}(P,a),w)
+\mathrm{eval}(\mathrm{specialize}(P,a),w)
 =
-\operatorname{evalNat}(P,a,w).
+\mathrm{evalNat}(P,a,w).
 $$
 
 Using this identity together with the C2 halting reduction, Lean
@@ -432,7 +434,7 @@ kernel-checked the existence of a polynomial family whose specialized
 instances satisfy
 
 $$
-\operatorname{Halting}(a)
+\mathrm{Halting}(a)
 \leftrightarrow
 \exists w,\;Q_a(w)=0
 $$
@@ -475,7 +477,7 @@ One encoding-level qualification remains. The audit has not separately
 formalized a computable finite syntax encoding
 
 $$
-a\mapsto \operatorname{code}(Q_a)
+a\mapsto \mathrm{code}(Q_a)
 $$
 
 for MvPolynomial instances. Accordingly, we do not claim that the

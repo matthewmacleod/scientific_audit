@@ -11,6 +11,7 @@
 - [Wikepedia Background Multiplicative Function](https://en.wikipedia.org/wiki/Multiplicative_function)
 - [Wikepedia Background Analytic Number Theory](https://en.wikipedia.org/wiki/Analytic_number_theory)
 - [Terence Tao's Intro](https://terrytao.wordpress.com/2015/09/11/the-erdos-discrepancy-problem-via-the-elliott-conjecture/)
+- [Terence Tao remark](https://terrytao.wordpress.com/2015/10/30/a-small-remark-on-the-elliott-conjecture/)
 
 ## Experiment
 

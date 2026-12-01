@@ -7,6 +7,8 @@
 
 - [OpenAI formalization scope: hyperbolicity cones without semidefinite lifts](https://github.com/openai/math/blob/main/lean/docs/095.md)
 - [OpenAI Comparator: `HyperbolicCones.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/HyperbolicCones.lean)
+- [Berkeley lecture notes](https://math.berkeley.edu/~nikhil/courses/270/lec11.pdf)
+
 
 ## Experiment
 
@@ -18,9 +20,9 @@ Distinguish two notions of semidefinite representability:
 Schematically,
 
 $$
-\neg\operatorname{SemidefiniteLift}(C)
+\neg\mathrm{SemidefiniteLift}(C)
 \Longrightarrow
-\neg\operatorname{Spectrahedral}(C),
+\neg\mathrm{Spectrahedral}(C),
 $$
 
 but a nonspectrahedral set may still admit a semidefinite lift.
@@ -198,7 +200,7 @@ Clean.
 Importantly, its theorem quantifies only over linear pencils
 
 $$
-L:\text{Ambient}\to\operatorname{Sym}_N
+L:\text{Ambient}\to\mathrm{Sym}_N
 $$
 
 in the same ambient coordinates. There are no auxiliary variables and no projection in the statement.

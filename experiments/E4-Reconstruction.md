@@ -9,21 +9,21 @@
 
 - [OpenAI paper: The exact reconstruction threshold for the three-state symmetric channel](https://github.com/openai/math/tree/main/preprints/The-exact-reconstruction-threshold-for-the-three-state-symmetric-channel-September-25-2026)
 - [OpenAI math repository](https://github.com/openai/math)
--
-- [Wikepedia](https://en.wikipedia.org/wiki/Reconstruction_conjecture)
+- [Wikipedia](https://en.wikipedia.org/wiki/Reconstruction_conjecture)
+- [Wenjian Liu Paper](https://people.math.wisc.edu/~roch/teaching_files/285k.1.10s/WenjianL.pdf)
 
 ### Experiment
 
 Compare the advertised exact reconstruction threshold
 
 $$
-\operatorname{Reconstructs}\iff d\lambda^2>1
+\mathrm{Reconstructs} \iff d\lambda^2 > 1
 $$
 
 with a formal statement establishing only the supercritical direction,
 
 $$
-d\lambda^2>1\;\Longrightarrow\;\operatorname{Reconstructs}.
+d\lambda^2>1\;\Longrightarrow\;\mathrm{Reconstructs}.
 $$
 
 The exact threshold also requires non-reconstruction at or below the threshold. The experiment should test whether SemantEq correctly distinguishes a biconditional from one of its implications.

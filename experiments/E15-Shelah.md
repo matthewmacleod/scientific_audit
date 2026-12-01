@@ -9,6 +9,7 @@
 - [OpenAI Comparator: `CHObstruction.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/CHObstruction.lean)
 - [OpenAI Comparator configuration: `CHObstruction.json`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/CHObstruction.json)
 - [OpenAI implementation: `OAI/ModelTheory/Categoricity/Main.lean`](https://github.com/openai/math/blob/main/lean/OAI/ModelTheory/Categoricity/Main.lean)
+- [Wikipedia Categorical theory](https://en.wikipedia.org/wiki/Categorical_theory) 
 
 ## Background
 
@@ -322,17 +323,17 @@ $$
 \mathrm{CH}
 \Longrightarrow
 \exists K,\lambda>h(\aleph_0):
-\operatorname{Categorical}(K,\lambda)
+\mathrm{Categorical}(K,\lambda)
 \land
-\neg\operatorname{Categorical}(K,h(\aleph_0)).
+\neg\mathrm{Categorical}(K,h(\aleph_0)).
 $$
 
 The noncategoricity step is particularly clean:
 
 $$
-\operatorname{TwoModels}(K,\mu)
+\mathrm{TwoModels}(K,\mu)
 \Rightarrow
-\neg\operatorname{Categorical}(K,\mu),
+\neg\mathrm{Categorical}(K,\mu),
 $$
 
 because OpenAI defines TwoModels as two models of size $(\mu)$ with no isomorphism, while Categorical μ demands an isomorphism between every such pair.

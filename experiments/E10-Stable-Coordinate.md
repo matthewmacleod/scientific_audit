@@ -6,6 +6,7 @@
 
 - [OpenAI formalization scope: a stable-coordinate counterexample in four variables](https://github.com/openai/math/blob/main/lean/docs/049.md)
 - [OpenAI Comparator: `StableCoordinateFour.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/StableCoordinateFour.lean)
+- [Wolfram MathWorld](https://mathworld.wolfram.com/StableCoordinateConjecture.html)
 
 ## Background
 
@@ -43,12 +44,12 @@ The OpenAI source does this exact step:
 
 $$
 \underbrace{
-\operatorname{Stable}(f)\land\neg\operatorname{Coordinate}(f)
+\mathrm{Stable}(f)\land\neg\mathrm{Coordinate}(f)
 }_{\text{explicit witness}}
 \quad\Longrightarrow\quad
 \underbrace{
 \neg\forall g\,
-(\operatorname{Stable}(g)\to\operatorname{Coordinate}(g))
+(\mathrm{Stable}(g)\to\mathrm{Coordinate}(g))
 }_{\text{conjecture false}}.
 $$
 
@@ -136,7 +137,7 @@ R_5 \simeq_{\mathbb C} R_4[w]
 \]
 and proves
 \[
-\operatorname{IsOneStableCoordinate}(g)
+\mathrm{IsOneStableCoordinate}(g)
 \iff
 \exists \phi:R_4[w]\simeq_{\mathbb C}R_4[w],
 \quad
@@ -247,9 +248,9 @@ plus the stronger all-fiber statement
 $$
 \boxed{
 \forall t,\;
-\operatorname{Fiber}(f-t)\simeq\mathbb A^3
+\mathrm{Fiber}(f-t)\simeq\mathbb A^3
 \land
-\neg\operatorname{Rectifiable}(t)
+\neg\mathrm{Rectifiable}(t)
 }.
 $$
 

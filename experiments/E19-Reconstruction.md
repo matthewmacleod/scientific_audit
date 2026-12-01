@@ -22,6 +22,9 @@ paper and three-state comparator targets.
 - `OAI/Probability/ThreeState/Main.lean`
 - `OAI/Probability/ThreeStateClauses/Main.lean`
 
+- [IAS notes](https://www.ias.edu/video/reconstruction-trees-and-hypertrees)
+
+
 ## Background
 
 For the symmetric three-state broadcast model, the current family claim

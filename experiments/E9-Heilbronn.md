@@ -6,6 +6,7 @@
 
 - [OpenAI formalization scope: a power improvement in the Heilbronn triangle lower bound](https://github.com/openai/math/blob/main/lean/docs/191.md)
 - [OpenAI Comparator: `HeilbronnTriangle.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/HeilbronnTriangle.lean)
+- [Wikipedia Heilbronn triangle problem](https://en.wikipedia.org/wiki/Heilbronn_triangle_problem)
 
 
 ## Background
@@ -116,7 +117,7 @@ The pinned comparator makes E9-C quite crisp. Its first theorem gives a positive
 $$
 0<\eta/2
 \quad\text{and}\quad
-\neg\operatorname{eventualAlmostUpperBound}(\eta/2).
+\neg\mathrm{eventualAlmostUpperBound}(\eta/2).
 $$
 
 That is exactly the substantive implication we want to isolate.

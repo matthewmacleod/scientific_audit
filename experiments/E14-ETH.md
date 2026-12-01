@@ -9,6 +9,7 @@
 - [OpenAI Comparator: `SubexponentialSAT.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SubexponentialSAT.lean)
 - [Anthropic formal-math ETH README](https://github.com/anthropics/formal-math/blob/main/eth/README.md)
 - [Anthropic `MainResults.lean`](https://github.com/anthropics/formal-math/blob/main/eth/MainResults.lean)
+- [Wikipedia Exponential time hypothesis](https://en.wikipedia.org/wiki/Exponential_time_hypothesis)
 
 ## Experiment
 

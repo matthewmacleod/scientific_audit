@@ -7,6 +7,8 @@
 
 - [OpenAI paper: Riesz transforms and uniform rectifiability in higher codimension](https://github.com/openai/math/tree/main/preprints/Riesz-transforms-and-uniform-rectifiability-in-higher-codimension-September-24-2026)
 - [OpenAI Comparator: `RieszQuantitative.lean`](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/RieszQuantitative.lean)
+- [Guy David Intro](https://www.imo.universite-paris-saclay.fr/media/filer_public/6c/9c/6c9cf08d-2180-461c-af3c-65e89fe64edc/ur_in_parkcity2003.pdf)
+
 
 ## Background
 
