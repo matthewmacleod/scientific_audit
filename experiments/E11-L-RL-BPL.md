@@ -254,10 +254,44 @@ $$
 
 ## E11-B repair proof
 
+run
+
 ```
 cd SemantEq
 lake env lean ../src/e11_effective_separation.lean
 ```
+
+results
+```
+'ScientificAudit.E11B.pointwise_correct_witness_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScientificAudit.E11B.no_computable_uniform_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScientificAudit.E11B.halting_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+That output means all three theorems compiled successfully, including the actual separation result:
+
+$$
+\boxed{
+\forall c\,\exists b,\;Correct(c,b)
+}
+$$
+
+but
+
+$$
+\boxed{
+\neg\exists f\text{ computable}\;
+\forall c,\;Correct(c,f(c))
+}
+$$
+
+for the halting predicate.
+
+And the axiom audit is exactly what we want:
+- propext
+- Classical.choice
+- Quot.sound
+- no sorryAx
 
 E11-B is now a genuine kernel-checked witness that pointwise/extensional existence does not by itself supply an effective uniform procedure.
 
