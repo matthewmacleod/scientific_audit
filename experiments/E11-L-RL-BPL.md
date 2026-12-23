@@ -252,3 +252,12 @@ $$
 \text{effective compiler theorem}.
 $$
 
+## E11-B repair proof
+
+```
+cd SemantEq
+lake env lean ../src/e11_effective_separation.lean
+```
+
+E11-B is now a genuine kernel-checked witness that pointwise/extensional existence does not by itself supply an effective uniform procedure.
+
