@@ -2,10 +2,10 @@
 
 We test various results from [Working with academic communities to build scientific understanding](https://openai.com/index/building-scientific-understanding-with-academic-communities/)
 
-Paper: [aixiv.online/abs/2612.13824](https://aixiv.online/abs/2612.13824)
-
-
 This repo audits whether formalized scientific results support the human-facing claims associated with them. We distinguish semantic equivalence, one-way entailment, and weaker or stronger formalizations using SemantEq-Eval and SemantEq-ProofAudit.
+
+Paper describing this work: [aixiv.online/abs/2612.13824](https://aixiv.online/abs/2612.13824)
+
 
 We use the [SemantEq](https://arxiv.org/abs/2610.32919) approach to determining these probes.
 
